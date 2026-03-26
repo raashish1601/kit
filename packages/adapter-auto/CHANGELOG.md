@@ -1,5 +1,17 @@
 # @sveltejs/adapter-auto
 
+## 8.0.0-next.0
+### Major Changes
+
+
+- breaking: require SvelteKit 3 ([#15506](https://github.com/sveltejs/kit/pull/15506))
+
+
+### Patch Changes
+
+- Updated dependencies [[`03670ad`](https://github.com/sveltejs/kit/commit/03670ad1a5a54cc9813147b07233e1e76d1f938d), [`cb9d416`](https://github.com/sveltejs/kit/commit/cb9d416d05266b6237f2856fb94df5b8a9b04279), [`caf3a18`](https://github.com/sveltejs/kit/commit/caf3a18de6581ab7d454d6fa8ad37ebdbdef95e6), [`4777827`](https://github.com/sveltejs/kit/commit/4777827246727045cf0209399751377564e7951d), [`a2792e2`](https://github.com/sveltejs/kit/commit/a2792e2cdc2dee91c20c7bfd921a104b539abae5), [`ba36148`](https://github.com/sveltejs/kit/commit/ba36148577ed0bc2675034a3d57001d71d328cd1), [`e2f3075`](https://github.com/sveltejs/kit/commit/e2f3075ef299b91175fae116e6a76269002029cf), [`03670ad`](https://github.com/sveltejs/kit/commit/03670ad1a5a54cc9813147b07233e1e76d1f938d), [`047d6a0`](https://github.com/sveltejs/kit/commit/047d6a0f1c3fd1bc6f90a81177a2834b023a64b3), [`a0fbe2a`](https://github.com/sveltejs/kit/commit/a0fbe2a3e985bc5cf5c14774ae7a231fd243d918), [`87603d1`](https://github.com/sveltejs/kit/commit/87603d13d009cada171c9b5d5daad5adad4f72de), [`096962c`](https://github.com/sveltejs/kit/commit/096962c47b0b0f63acd0d539d3973797e4867487), [`d545970`](https://github.com/sveltejs/kit/commit/d54597018308068aea5268e6c45b26398cd57607), [`03670ad`](https://github.com/sveltejs/kit/commit/03670ad1a5a54cc9813147b07233e1e76d1f938d), [`e2f3075`](https://github.com/sveltejs/kit/commit/e2f3075ef299b91175fae116e6a76269002029cf), [`d06affc`](https://github.com/sveltejs/kit/commit/d06affc9246c676fc32b644efc0bbf53b42bc67d), [`5e34a8c`](https://github.com/sveltejs/kit/commit/5e34a8c7fc8238af36486ce4c9a81aa0b3bb4ec1), [`8af47eb`](https://github.com/sveltejs/kit/commit/8af47eb06f9a1a883058de059ccf81aab4e85627), [`bdbbe07`](https://github.com/sveltejs/kit/commit/bdbbe07e41622745d3b924bcfef43ccf2fcd7d8f), [`e2f3075`](https://github.com/sveltejs/kit/commit/e2f3075ef299b91175fae116e6a76269002029cf), [`03670ad`](https://github.com/sveltejs/kit/commit/03670ad1a5a54cc9813147b07233e1e76d1f938d), [`caf3a18`](https://github.com/sveltejs/kit/commit/caf3a18de6581ab7d454d6fa8ad37ebdbdef95e6), [`71e8205`](https://github.com/sveltejs/kit/commit/71e82053ace295607290b5c719f57b6f17ef9bd8), [`8823037`](https://github.com/sveltejs/kit/commit/8823037b4a341013cc40a9bb688ee23bda3dbb04), [`03670ad`](https://github.com/sveltejs/kit/commit/03670ad1a5a54cc9813147b07233e1e76d1f938d), [`2fb1334`](https://github.com/sveltejs/kit/commit/2fb13344074a4c8171033c68c2ea3ed9e61043a8), [`1d76212`](https://github.com/sveltejs/kit/commit/1d76212740f59ed58839ef569899c653870834fd), [`00369db`](https://github.com/sveltejs/kit/commit/00369db2f3e89d459dac95be7eba2b2c4da081df)]:
+  - @sveltejs/kit@3.0.0-next.0
+
 ## 7.0.1
 ### Patch Changes
 

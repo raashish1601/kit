@@ -765,4 +765,34 @@ describe('deep_set', () => {
 		// @ts-ignore
 		expect(Object.prototype.toString.property).toBeUndefined();
 	});
+
+	test.each([
+		{
+			name: 'replaces undefined object intermediates',
+			target: { user: undefined },
+			keys: ['user', 'name'],
+			expected: { user: { name: 'alice' } }
+		},
+		{
+			name: 'replaces null object intermediates',
+			target: { user: null },
+			keys: ['user', 'name'],
+			expected: { user: { name: 'alice' } }
+		},
+		{
+			name: 'replaces undefined array intermediates',
+			target: { users: undefined },
+			keys: ['users', '0', 'name'],
+			expected: { users: [{ name: 'alice' }] }
+		},
+		{
+			name: 'replaces null array intermediates',
+			target: { users: null },
+			keys: ['users', '0', 'name'],
+			expected: { users: [{ name: 'alice' }] }
+		}
+	])('$name', ({ target, keys, expected }) => {
+		deep_set(target, keys, 'alice');
+		expect(target).toEqual(expected);
+	});
 });
